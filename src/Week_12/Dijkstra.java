@@ -111,7 +111,7 @@ public class Dijkstra {
         int source = scanner.nextInt();
 
         if (source < 0 || source >= n) {
-            System.out.println("Đỉnh bắt đầu không hợp lệ!");
+            System.out.println("Đỉnh bắt đầu không hợp lệ");
         } else {
             dijkstra(graph, source);
         }
